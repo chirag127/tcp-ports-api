@@ -441,7 +441,7 @@
       "transport": "sctp",
       "name": "lcs-ap",
       "description": "LCS Application Protocol",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2010-06-04"
     },
     {

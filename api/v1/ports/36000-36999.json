@@ -72,7 +72,7 @@
       "transport": "sctp",
       "name": "s1-control",
       "description": "S1-Control Plane (3GPP)",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2009-09-01"
     },
     {
@@ -108,7 +108,7 @@
       "transport": "sctp",
       "name": "x2-control",
       "description": "X2-Control Plane (3GPP)",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2009-09-01"
     },
     {

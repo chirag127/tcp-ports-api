@@ -1538,7 +1538,7 @@
       "portRange": null,
       "transport": "tcp",
       "name": "radsec",
-      "description": "Secure Radius Service",
+      "description": "Secure RADIUS Service",
       "assignee": "[IESG]",
       "registrationDate": "2005-05"
     },
@@ -1547,7 +1547,7 @@
       "portRange": null,
       "transport": "udp",
       "name": "radsec",
-      "description": "Secure Radius Service",
+      "description": "Secure RADIUS Service",
       "assignee": "[IESG]",
       "registrationDate": "2005-05"
     },

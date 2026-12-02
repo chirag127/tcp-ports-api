@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.csv",
-  "count": 14545,
+  "count": 14548,
   "records": [
     {
       "port": 0,
@@ -33325,7 +33325,7 @@
       "portRange": null,
       "transport": "tcp",
       "name": "radsec",
-      "description": "Secure Radius Service",
+      "description": "Secure RADIUS Service",
       "assignee": "[IESG]",
       "registrationDate": "2005-05"
     },
@@ -33334,7 +33334,7 @@
       "portRange": null,
       "transport": "udp",
       "name": "radsec",
-      "description": "Secure Radius Service",
+      "description": "Secure RADIUS Service",
       "assignee": "[IESG]",
       "registrationDate": "2005-05"
     },
@@ -93901,7 +93901,34 @@
     },
     {
       "port": null,
-      "portRange": "7130-7160",
+      "portRange": "7130-7150",
+      "transport": null,
+      "name": null,
+      "description": "Unassigned",
+      "assignee": null,
+      "registrationDate": null
+    },
+    {
+      "port": 7151,
+      "portRange": null,
+      "transport": "tcp",
+      "name": "ambesasql",
+      "description": "AmbesaSQL Database Server",
+      "assignee": "[Sergi_Ortiz_Gómez]",
+      "registrationDate": "2026-11-19"
+    },
+    {
+      "port": 7151,
+      "portRange": null,
+      "transport": "udp",
+      "name": null,
+      "description": "Reserved",
+      "assignee": null,
+      "registrationDate": null
+    },
+    {
+      "port": null,
+      "portRange": "7152-7160",
       "transport": null,
       "name": null,
       "description": "Unassigned",
@@ -101879,7 +101906,7 @@
       "transport": "udp",
       "name": "pfcp",
       "description": "Destination Port number for PFCP",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2017-05-08"
     },
     {
@@ -103031,7 +103058,7 @@
       "transport": "sctp",
       "name": "lcs-ap",
       "description": "LCS Application Protocol",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2010-06-04"
     },
     {
@@ -114632,7 +114659,7 @@
       "transport": "udp",
       "name": "s102",
       "description": "S102 application",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2009-08-26"
     },
     {
@@ -118610,7 +118637,7 @@
       "transport": "sctp",
       "name": "s1-control",
       "description": "S1-Control Plane (3GPP)",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2009-09-01"
     },
     {
@@ -118646,7 +118673,7 @@
       "transport": "sctp",
       "name": "x2-control",
       "description": "X2-Control Plane (3GPP)",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2009-09-01"
     },
     {

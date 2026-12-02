@@ -1,7 +1,7 @@
 {
   "generatedFrom": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.csv",
   "bucket": "7000-7999",
-  "count": 534,
+  "count": 537,
   "records": [
     {
       "port": 7000,
@@ -941,7 +941,34 @@
     },
     {
       "port": null,
-      "portRange": "7130-7160",
+      "portRange": "7130-7150",
+      "transport": null,
+      "name": null,
+      "description": "Unassigned",
+      "assignee": null,
+      "registrationDate": null
+    },
+    {
+      "port": 7151,
+      "portRange": null,
+      "transport": "tcp",
+      "name": "ambesasql",
+      "description": "AmbesaSQL Database Server",
+      "assignee": "[Sergi_Ortiz_Gómez]",
+      "registrationDate": "2026-11-19"
+    },
+    {
+      "port": 7151,
+      "portRange": null,
+      "transport": "udp",
+      "name": null,
+      "description": "Reserved",
+      "assignee": null,
+      "registrationDate": null
+    },
+    {
+      "port": null,
+      "portRange": "7152-7160",
       "transport": null,
       "name": null,
       "description": "Unassigned",

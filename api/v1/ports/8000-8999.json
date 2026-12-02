@@ -4113,7 +4113,7 @@
       "transport": "udp",
       "name": "pfcp",
       "description": "Destination Port number for PFCP",
-      "assignee": "[Kimmo_Kymalainen]",
+      "assignee": "[Dongwook_Kim]",
       "registrationDate": "2017-05-08"
     },
     {
